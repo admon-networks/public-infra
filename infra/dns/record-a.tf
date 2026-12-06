@@ -8,4 +8,6 @@ removed {
 }
 
 # admon-networks.com と www は、停止中の Lightsail を向いていたため削除した。
-# トップページ（ポートフォリオ）を作るときに、CloudFront 向けのエイリアスとして作り直す。
+
+# admon-networks.com と www の A／AAAA は、infra/blog/apex-redirect.tf で管理している（ブログへ 301 転送）。
+# トップページ（ポートフォリオ）を作るときに、そちらを置き換える。
